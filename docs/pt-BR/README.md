@@ -43,7 +43,7 @@ O mapa base utiliza blocos raster do OpenStreetMap. A troca de idioma atualmente
 
 A aplicação é executada no navegador e não está vinculada ao Ubuntu nem a uma distribuição Linux específica.
 
-**Requisitos:** Git, Node.js 24 LTS, npm, navegador com suporte WebGL compatível e conexão à internet.
+**Requisitos:** Git, Node.js 24 LTS, npm, navegador com suporte a WebGL 2 e conexão à internet.
 
 ```sh
 git clone https://github.com/kayo-willian/where-the-waters-meet.git
@@ -71,7 +71,7 @@ Consulte o [roteiro](ROTEIRO.md) e as [fontes de dados](FONTES_DE_DADOS.md) para
 | Componente | Função |
 | --- | --- |
 | TypeScript, HTML e CSS | Interface no navegador |
-| MapLibre GL JS e WebGL | Renderização e interação cartográfica |
+| MapLibre GL JS 6 e WebGL 2 | Renderização e interação cartográfica |
 | OpenStreetMap | Mapa base experimental |
 | Vite e Node.js | Desenvolvimento e compilação |
 | GitHub Actions | Verificação de tipos, testes e compilação |
