@@ -113,11 +113,15 @@ Para pesquisas e trabalhos acadêmicos, consulte os [metadados de citação](../
 
 O projeto tem finalidade informativa e educacional, não constitui serviço oficial de navegação, monitoramento ambiental ou segurança. A capa é uma ilustração conceitual, não um registro de satélite. Consulte a [isenção de responsabilidade](ISENCAO_DE_RESPONSABILIDADE.md).
 
-## Assistência de Inteligência Artificial
+## Desenvolvimento assistido por IA (Vibe Coding)
 
-Onde as Águas se Encontram foi idealizado por Kayo Willian como um projeto independente dedicado à exploração geográfica, hidrológica e ambiental das águas amazônicas.
+Onde as Águas se Encontram é desenvolvido utilizando uma abordagem assistida por inteligência artificial, popularmente conhecida como vibe coding. Uma parte substancial do código-fonte, da arquitetura, da documentação e dos testes automatizados foi gerada ou aprimorada em colaboração com ferramentas de inteligência artificial.
 
-Embora a ideia original, a direção criativa e as decisões finais pertençam ao seu idealizador, uma parte substancial do planejamento, da implementação, da documentação, dos testes e das revisões técnicas tem sido realizada com assistência de inteligência artificial.
+A concepção original, a direção criativa, o recorte geográfico, os experimentos práticos, os testes locais e as decisões finais são conduzidos pelo idealizador do projeto, Kayo Willian.
+
+O projeto constitui tanto uma iniciativa experimental de software quanto uma experiência de aprendizado na interseção entre tecnologia, dados geoespaciais e águas amazônicas. Ainda não passou por validação científica.
+
+### Ferramentas e modelos de IA
 
 - ChatGPT Plus (GPT-6.2): planejamento do projeto, discussões arquiteturais, orientação e revisão técnica.
 - OpenAI Codex (Astra GPT-6.2): implementação do software, testes, documentação e manutenção do repositório.

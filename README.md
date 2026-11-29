@@ -113,11 +113,15 @@ For research and academic use, consult [citation metadata](CITATION.cff). Additi
 
 This is an informational and educational project, not an official navigation, environmental monitoring or safety service. The cover is conceptual artwork, not satellite data. See the [disclaimer](docs/DISCLAIMER.md).
 
-## AI Assistance
+## AI-Assisted Development (Vibe Coding)
 
-Where the Waters Meet was conceived by Kayo Willian as an independent project focused on the geographic, hydrological and environmental exploration of Amazonian waters.
+Where the Waters Meet is developed using an AI-assisted approach commonly known as vibe coding. A substantial portion of its source code, architecture, documentation and automated tests has been generated or refined through collaboration with artificial intelligence.
 
-While the original idea, creative direction and final decisions belong to its creator, a substantial part of the planning, implementation, documentation, testing and technical review has been carried out with the assistance of artificial intelligence.
+The project's original concept, creative direction, geographic scope, practical experiments, local testing and final decisions are led by its creator, Kayo Willian.
+
+The project serves as both an experimental software initiative and a learning experience at the intersection of technology, geospatial data and Amazonian waters. It has not undergone scientific validation.
+
+### AI tools and models
 
 - ChatGPT Plus (GPT-6.2): project planning, architectural discussions, technical guidance and review.
 - OpenAI Codex (Astra GPT-6.2): software implementation, testing, documentation and repository maintenance.
