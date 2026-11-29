@@ -1,11 +1,6 @@
 import type { Map } from 'maplibre-gl'
 
-interface SatelliteSource {
-  id: string
-  minzoom: number
-  maxzoom: number
-  bounds: [number, number, number, number]
-}
+import { parseSatelliteSources } from './local-data'
 
 export async function addLocalSatellite(
   map: Map,
@@ -35,7 +30,8 @@ export async function addLocalSatellite(
       throw new Error('Satellite metadata unavailable')
     }
 
-    const sources: SatelliteSource[] = await response.json()
+    const sources = parseSatelliteSources(await response.json())
+    if (sources.length === 0) throw new Error('No satellite sources')
 
     for (const source of sources) {
       const sentinel = source.id.startsWith('sentinel')
@@ -64,7 +60,7 @@ export async function addLocalSatellite(
         paint: {
           'raster-fade-duration': 0,
         },
-      }, 'water-surfaces-fill')
+      }, map.getLayer('water-surfaces-fill') ? 'water-surfaces-fill' : undefined)
 
       select.add(new Option(
         sentinel
@@ -85,8 +81,7 @@ export async function addLocalSatellite(
     })
 
     select.disabled = false
-  } catch (error) {
-    console.error(error)
+  } catch {
     select.options[0].textContent = pt
       ? 'Dados indisponíveis'
       : 'Data unavailable'

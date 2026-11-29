@@ -1,3 +1,4 @@
+import { localDataEnabled } from './local-data'
 import { addLocalHydrography } from './hydrography'
 import { text, language, applyLanguage } from './language'
 import mapLibreLicense from "../node_modules/maplibre-gl/LICENSE.txt?url"
@@ -46,9 +47,8 @@ function initialize() {
     return
   }
 
-  if (import.meta.env.DEV) {
-    map.once('load', () => addLocalHydrography(map, language))
-  }
+  const local = localDataEnabled(location.hostname, import.meta.env.DEV, location.search)
+  map.once('load', () => { void addLocalHydrography(map, language, local) })
 
   map.addControl(new NavigationControl(), 'top-right')
   map.addControl(new ScaleControl({ unit: 'metric' }), 'bottom-left')
