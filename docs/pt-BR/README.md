@@ -27,17 +27,20 @@ A área inicial de estudo se estende em direção ao Arapiuns, Alter do Chão, B
 ## Desenvolvimento atual
 
 > **Experimental · Pré-lançamento**  
-> O mapa inicial é funcional. Ainda não há versão estável nem aplicação hospedada anunciada.
+> A [fundação v0.0.1](https://github.com/kayo-willian/where-the-waters-meet/releases/tag/v0.0.1) está publicada. O protótipo hidrográfico experimental está em desenvolvimento. Ainda não há versão estável nem aplicação hospedada anunciada.
 
 | Disponível | Em investigação |
 | --- | --- |
-| Mapa interativo centrado em Santarém | Geometrias verificadas de superfícies da água |
+| Mapa interativo centrado em Santarém | Verificação e redistribuição dos dados hidrográficos |
 | Deslocamento, zoom, rotação, bússola e retorno | Limites municipais oficiais |
 | Escala métrica e coordenadas do centro | Registros reais de estações hidrológicas |
 | Inglês e português brasileiro | Rede hidrográfica conectada |
-| Diagnóstico gráfico local | Observações ambientais |
+| Diagnóstico gráfico local e terreno 3D opcional | Observações ambientais |
+| Camadas locais opcionais de água e satélite | Cobertura atualizada, precisão do terreno e reformulação visual |
 
-O mapa base utiliza blocos raster do OpenStreetMap. A troca de idioma atualmente recarrega a câmera inicial. O mapa carregou no Firefox no Ubuntu; o desempenho gráfico e a compatibilidade com outras distribuições Linux ainda precisam ser testados.
+O protótipo permite ocultar o mapa base do OpenStreetMap, classificar polígonos de água locais opcionais e selecionar uma cena de satélite local por vez. O laboratório de 29 de novembro utilizou 21 MultiPolygons da ANA, imagens Sentinel-2 (10 m) e CBERS-4A (2 m), com elevação opcional do Mapzen. Os dados de pesquisa não acompanham a distribuição. O [registro de investigação das fontes](FONTES_DE_DADOS.md) descreve cenas, processamento e limitações.
+
+O protótipo hidrográfico foi testado no Ubuntu com Firefox, com estimativas informais de 50–64 FPS na Intel HD Graphics 4000. Essas observações não constituem benchmark. A troca de idioma ainda reinicia a câmera e a seleção de camadas.
 
 ## Primeiros passos
 
@@ -58,11 +61,11 @@ Para instalação detalhada, comandos de desenvolvimento, testes gráficos e sol
 
 ## Direção do projeto
 
-A próxima etapa prioriza a verificação dos dados geográficos e hidrológicos antes da implementação de novas camadas.
+A próxima etapa prioriza a validação das camadas opcionais, a confirmação dos direitos dos dados, a reformulação da interface de exploração e a investigação de observações hidrológicas reais.
 
 **Seguir o Rio** é uma funcionalidade prevista para explorar o Tapajós desde a confluência do Juruena e do Teles Pires até a foz em Santarém. Serão necessárias conexões hidrográficas validadas para traçar percursos, afluentes, direções de fluxo e distâncias.
 
-Investigações futuras poderão incluir níveis, vazões, cheias e secas, relevo, chuva, imagens de satélite, queimadas, fumaça e qualidade do ar, com possibilidade de acesso sem conexão e visualização em globo.
+Investigações futuras poderão incluir níveis, vazões, cheias e secas, melhorias no relevo e na cobertura de satélite, chuva, queimadas, fumaça e qualidade do ar, com possibilidade de acesso sem conexão e visualização em globo.
 
 Consulte o [roteiro](ROTEIRO.md) e as [fontes de dados](FONTES_DE_DADOS.md) para conhecer o escopo, as etapas e as limitações.
 
