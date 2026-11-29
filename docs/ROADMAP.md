@@ -4,11 +4,11 @@
 
 This is a tentative sequence, not a release schedule.
 
-1. Validate the experimental v0.0.1 map on the target Firefox and Intel HD Graphics 4000 environment.
-2. Inspect real hydrological station records and candidate water surface datasets near Santarém using QGIS. Check license, scale and observation period before adopting them.
-3. Add verified water surfaces and official boundaries as separate layers.
+1. Foundation: v0.0.1 published. Initial Ubuntu/Firefox testing completed; broader Linux compatibility remains open.
+2. Local prototype: QGIS water surface research, optional hydrography, satellite XYZ tiles and 3D terrain tested visually. Input validation and local production preview tested; alpha publication and dataset rights review remain pending.
+3. Redesign the exploration interface; improve imagery coverage and evaluate elevation quality. Investigate real ANA station records and official municipal boundaries.
 4. Expand coverage along the Tapajós basin and validate river network connectivity. Evaluate Rust for graph construction and traversal when the task warrants it.
-5. Develop Follow the River from the Juruena and Teles Pires confluence to the mouth at Santarém. Evaluate terrain, flow visualization and further environmental observations later.
+5. Develop Follow the River from the Juruena and Teles Pires confluence to the mouth at Santarém, then investigate flow visualization and further environmental observations.
 
 ## Geographic scope
 

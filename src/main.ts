@@ -1,3 +1,5 @@
+import { localDataEnabled } from './local-data'
+import { addLocalHydrography } from './hydrography'
 import { text, language, applyLanguage } from './language'
 import mapLibreLicense from "../node_modules/maplibre-gl/LICENSE.txt?url"
 import { trackDiagnostics } from "./diagnostics"
@@ -29,7 +31,7 @@ function initialize() {
   try {
     map = new Map({
       container: 'map', style: mapStyle(language), ...initialView,
-      pixelRatio: 1, maxZoom: 19, maxPitch: 0,
+      pixelRatio: 1, maxZoom: 19, maxPitch: 65,
       attributionControl: { compact: false },
       locale: {
         'Map.Title': text('mapTitle'),
@@ -44,6 +46,9 @@ function initialize() {
     reportError(text('failed'), text('webglError'))
     return
   }
+
+  const local = localDataEnabled(location.hostname, import.meta.env.DEV, location.search)
+  map.once('load', () => { void addLocalHydrography(map, language, local) })
 
   map.addControl(new NavigationControl(), 'top-right')
   map.addControl(new ScaleControl({ unit: 'metric' }), 'bottom-left')

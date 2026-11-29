@@ -4,6 +4,19 @@
 
 ## Unreleased
 
+## 0.1.0-alpha.1 - 2026-11-29
+
+- Added optional local hydrographic GeoJSON, categorized water body controls and basemap visibility.
+- Added optional Sentinel-2 and CBERS-4A XYZ imagery with explicit scene selection and validated metadata.
+- Added experimental on-demand elevation terrain and camera tilt.
+- Restricted research data loading to loopback; clean clones do not require third-party research files. Production previews require explicit opt-in and manually supplied local files.
+- Added synthetic tests for local access rules, GeoJSON structure and satellite metadata.
+- Recorded the November 29 QGIS, GDAL and Firefox experiments, dataset provenance and redistribution limitations.
+- Updated bilingual documentation and added three attributed development screenshots.
+- Local validation on Ubuntu: 10 tests passed, TypeScript and production build succeeded, npm audit reported zero vulnerabilities. The owner confirmed operation in development and production preview.
+
+The alpha distributes code and selected screenshots, not the underlying research datasets. The interface is experimental; visual redesign, broader Linux testing, dataset rights and hydrological station research remain pending.
+
 ## 0.0.1 - 2026-11-29
 
 - Updated MapLibre GL JS to 6.20.0 to address [GHSA-jrc7-96c5-q579](https://github.com/advisories/GHSA-jrc7-96c5-q579). Adjusted the license asset and module worker configuration for Vite. WebGL 2 is now required. Local testing on Ubuntu and Firefox confirmed map operation in development and production preview; npm audit reported no vulnerabilities during the migration.

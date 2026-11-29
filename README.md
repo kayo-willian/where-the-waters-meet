@@ -27,17 +27,28 @@ The first study area extends toward the Arapiuns, Alter do Chão, Belterra, Moju
 ## Current development
 
 > **Experimental · Pre-release**  
-> The initial map is functional. No stable release or hosted application has been announced.
+> The [v0.0.1 foundation](https://github.com/kayo-willian/where-the-waters-meet/releases/tag/v0.0.1) is published. The current code targets `v0.1.0-alpha.1` (Hydrographic Exploration). No stable release or hosted application has been announced.
 
 | Available now | Under investigation |
 | --- | --- |
-| Interactive map centered in Santarém | Verified water surface geometries |
+| Interactive map centered in Santarém | Verification and redistribution of hydrographic data |
 | Pan, zoom, rotation, compass and reset | Official municipal boundaries |
 | Metric scale and center coordinates | Real hydrological station records |
 | English and Brazilian Portuguese | Connected river network |
-| Local graphics diagnostics | Environmental observations |
+| Local graphics diagnostics and optional 3D terrain | Environmental observations |
+| Optional local water and satellite layers | Updated coverage, terrain accuracy and visual redesign |
 
-The current basemap uses OpenStreetMap raster tiles. Language changes currently reload the initial camera. The map loaded in Firefox on Ubuntu; graphics performance and compatibility across other Linux distributions remain to be tested.
+The prototype can hide the OpenStreetMap basemap, classify optional local water polygons and select one local satellite scene at a time. The November 29 laboratory used 21 ANA MultiPolygons, Sentinel-2 imagery (10 m) and CBERS-4A imagery (2 m), with optional Mapzen elevation. Research datasets are not bundled. The [source investigation](docs/DATA_SOURCES.md) records the scenes, processing and limitations.
+
+The hydrography prototype was tested on Ubuntu and Firefox with informal frame estimates of 50–64 FPS on Intel HD Graphics 4000. These observations are not a benchmark. Language changes still reset the camera and layer selections.
+
+## Development evidence
+
+![Experimental 3D terrain with Sentinel-2 imagery over Santarém](docs/assets/evidence/2026-11-29/53-terrain-3d-sentinel-view.png)
+
+*Local research preview, November 29, 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright); Mapzen/AWS Terrain Tiles ([elevation sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). ANA/IBAMA attribution is visible in the interface; water overlays are switched off. The satellite files are not bundled.*
+
+The [development evidence archive](docs/assets/evidence/2026-11-29/README.md) records the early map, the limits of 10 m imagery and the first terrain experiment.
 
 ## Getting started
 
@@ -58,11 +69,11 @@ For detailed installation, development commands, graphics testing and troublesho
 
 ## Direction
 
-The next phase focuses on verifying geographic and hydrological data before implementing new layers.
+The next phase focuses on validating the optional layers, clarifying dataset rights, redesigning the exploration interface and investigating real hydrological observations.
 
 **Follow the River** is a planned feature to explore the Tapajós from the Juruena and Teles Pires confluence to its mouth in Santarém. It will require validated river connections to trace routes, tributaries, flow directions and distances.
 
-Later research may include water levels, discharge, floods and droughts, terrain, rainfall, satellite imagery, fires, smoke and air quality, with possible offline access and a globe view.
+Later research may include water levels, discharge, floods and droughts, improved terrain and satellite coverage, rainfall, fires, smoke and air quality, with possible offline access and a globe view.
 
 See the [roadmap](docs/ROADMAP.md) and [data sources](docs/DATA_SOURCES.md) for scope, sequencing and limitations.
 
