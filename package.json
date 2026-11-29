@@ -1,5 +1,6 @@
 {
   "name": "where-the-waters-meet",
+  "version": "0.0.1",
   "private": true,
   "license": "GPL-3.0-only",
   "type": "module",

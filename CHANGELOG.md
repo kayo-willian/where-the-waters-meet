@@ -4,7 +4,11 @@
 
 ## Unreleased
 
+## 0.0.1 - 2026-11-29
+
 - Updated MapLibre GL JS to 6.20.0 to address [GHSA-jrc7-96c5-q579](https://github.com/advisories/GHSA-jrc7-96c5-q579). Adjusted the license asset and module worker configuration for Vite. WebGL 2 is now required. Local testing on Ubuntu and Firefox confirmed map operation in development and production preview; npm audit reported no vulnerabilities during the migration.
+
+- Strengthened the OpenStreetMap attribution test by checking the exact expected HTML; CodeQL subsequently marked the alert as fixed.
 
 - Established the project documentation, GPL-3.0-only licensing and attribution records.
 - Implemented an experimental interactive map centered in Santarém, with navigation, scale, coordinates and local graphics diagnostics.
@@ -16,7 +20,7 @@
 - Configured CI, CodeQL and dependency review, with manual dependency version updates.
 - Hardened local credential and data exclusions.
 
-- Redesigned both READMEs with shared conceptual artwork, compact badges and a clear distinction between available and planned features.
+- Redesigned both READMEs with localized cover artwork, compact badges and a clear distinction between available and planned features.
 - Moved detailed Linux setup and graphics testing to bilingual getting started guides and expanded the research roadmap.
 
-The map loaded on the owner's Ubuntu system. Hardware acceleration and performance remain unverified. No stable release or version tag exists yet.
+The initial map was tested on Ubuntu with Firefox. This experimental release does not include independent hydrography, satellite imagery or 3D terrain. It is not a stable release.
