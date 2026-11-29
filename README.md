@@ -64,7 +64,27 @@ Data preparation and software development are treated as separate activities.
 
 See the [data investigation](docs/DATA_SOURCES.md), [architecture](docs/ARCHITECTURE.md) and [third-party notices](docs/THIRD_PARTY_NOTICES.md) for provenance, processing and limitations.
 
-See the [development evidence archive](docs/assets/evidence/2026-11-29/README.md) for earlier technical experiments and source credits.
+## Hydrographic exploration and remote sensing
+
+**Interactive hydrographic layers** — individual controls for river and lake surfaces over the Santarém basemap.
+
+![Hydrographic layer controls in the prototype](docs/assets/evidence/2026-11-29/27-hydrography-layer-controls.png)
+
+*[ANA/IBAMA — water bodies, 2019 revision](https://pamgia.ibama.gov.br/server/rest/services/BasesSincronizadas/lim_bho_massa_dagua_ana_p/FeatureServer/0); © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Categorical colors, not the physical water mixing boundary.*
+
+**Meeting of the Waters observed from space** — Sentinel-2A scene from November 8, 2026, inspected in QGIS.
+
+![Tapajós and Amazon confluence in Sentinel-2 imagery](docs/assets/evidence/2026-11-29/37-sentinel-2026-11-08-confluence-true-color.png)
+
+*Contains modified Copernicus Sentinel data 2026 (Earth Search); © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).*
+
+**3D terrain and higher-detail imagery** — CBERS-4A scene from September 26, 2026, fused 2 m product. The local crop does not cover the entire region.
+
+![Experimental terrain with CBERS-4A](docs/assets/evidence/2026-11-29/54-terrain-3d-cbers-view.png)
+
+*[INPE CBERS-4A/WPM, PCA RGB321](https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-PCA-FUSED-1), orbit/point 218/116; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) per collection metadata. CBERS-derived visual adaptations: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), respecting the broader INPE product notice. Other sources retain their own terms. © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright); Mapzen/AWS Terrain Tiles ([elevation sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). Water overlays are disabled; ANA/IBAMA is credited in the interface.*
+
+[Full technical gallery](docs/assets/evidence/2026-11-29/README.md) — hydrography, QGIS, graphics diagnostics, bilingual interface and urban resolution tests.
 
 ## Where it is going
 

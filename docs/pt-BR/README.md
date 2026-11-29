@@ -64,7 +64,27 @@ A preparação dos dados e o desenvolvimento do software são tratados como ativ
 
 Consulte a [investigação das fontes](FONTES_DE_DADOS.md), a [arquitetura](ARQUITETURA.md) e os [créditos de terceiros](CREDITOS_DE_TERCEIROS.md) para conhecer a procedência, o processamento e as limitações.
 
-Consulte o [arquivo de evidências de desenvolvimento](../assets/evidence/2026-11-29/README.md) para experimentos técnicos anteriores e atribuições das fontes.
+## Exploração hidrográfica e sensoriamento remoto
+
+**Camadas hidrográficas interativas** — controle individual das superfícies dos rios e lagos sobre a cartografia de Santarém.
+
+![Camadas hidrográficas no protótipo](../assets/evidence/2026-11-29/27-hydrography-layer-controls.png)
+
+*[ANA/IBAMA — massas d’água, revisão de 2019](https://pamgia.ibama.gov.br/server/rest/services/BasesSincronizadas/lim_bho_massa_dagua_ana_p/FeatureServer/0); © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright). Cores categóricas, não a fronteira física da mistura das águas.*
+
+**Encontro das Águas observado por satélite** — cena Sentinel-2A de 8 de novembro de 2026, investigada no QGIS.
+
+![Encontro dos rios Tapajós e Amazonas no Sentinel-2](../assets/evidence/2026-11-29/37-sentinel-2026-11-08-confluence-true-color.png)
+
+*Contains modified Copernicus Sentinel data 2026 (Earth Search); © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright).*
+
+**Terreno 3D e imagens de maior detalhe** — cena CBERS-4A de 26 de setembro de 2026, produto fusionado de 2 m. O recorte local não cobre toda a região.
+
+![Terreno experimental com CBERS-4A](../assets/evidence/2026-11-29/54-terrain-3d-cbers-view.png)
+
+*[INPE CBERS-4A/WPM, PCA RGB321](https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-PCA-FUSED-1), órbita/ponto 218/116; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) conforme os metadados da coleção. Adaptações visuais derivadas do CBERS: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), respeitando o aviso geral do INPE. As demais fontes conservam seus próprios termos. © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright); Mapzen/AWS Terrain Tiles ([fontes de elevação](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). Camadas de água desativadas; ANA/IBAMA creditada na interface.*
+
+[Galeria técnica completa](../assets/evidence/2026-11-29/README.md) — testes de hidrografia, QGIS, diagnóstico gráfico, interface bilíngue e resolução urbana.
 
 ## Para onde o projeto caminha
 
