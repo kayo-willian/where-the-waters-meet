@@ -4,6 +4,8 @@
 
 ## Unreleased
 
+- Updated MapLibre GL JS to 6.20.0 to address [GHSA-jrc7-96c5-q579](https://github.com/advisories/GHSA-jrc7-96c5-q579). Adjusted the license asset and module worker configuration for Vite. WebGL 2 is now required. Local testing on Ubuntu and Firefox confirmed map operation in development and production preview; npm audit reported no vulnerabilities during the migration.
+
 - Established the project documentation, GPL-3.0-only licensing and attribution records.
 - Implemented an experimental interactive map centered in Santarém, with navigation, scale, coordinates and local graphics diagnostics.
 - Added English and Brazilian Portuguese interfaces and documentation, with a locally saved language preference.

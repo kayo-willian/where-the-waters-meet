@@ -1,10 +1,13 @@
 import { text, language, applyLanguage } from './language'
-import mapLibreLicense from "maplibre-gl/LICENSE.txt?url"
+import mapLibreLicense from "../node_modules/maplibre-gl/LICENSE.txt?url"
 import { trackDiagnostics } from "./diagnostics"
-import { Map, NavigationControl, ScaleControl } from 'maplibre-gl'
+import { Map, NavigationControl, ScaleControl, setWorkerUrl } from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
 import './style.css'
 import { coordinates, mapStyle, initialView } from './cartography'
+
+setWorkerUrl(workerUrl)
 
 applyLanguage()
 document.querySelector<HTMLAnchorElement>("#map-license")!.href = mapLibreLicense

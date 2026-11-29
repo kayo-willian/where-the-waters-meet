@@ -43,7 +43,7 @@ The current basemap uses OpenStreetMap raster tiles. Language changes currently 
 
 The application is browser-based and is not tied to Ubuntu or any specific Linux distribution.
 
-**Requirements:** Git, Node.js 24 LTS, npm, a browser with compatible WebGL support and an internet connection.
+**Requirements:** Git, Node.js 24 LTS, npm, a browser with WebGL 2 support and an internet connection.
 
 ```sh
 git clone https://github.com/kayo-willian/where-the-waters-meet.git
@@ -71,7 +71,7 @@ See the [roadmap](docs/ROADMAP.md) and [data sources](docs/DATA_SOURCES.md) for 
 | Component | Role |
 | --- | --- |
 | TypeScript, HTML and CSS | Browser interface |
-| MapLibre GL JS and WebGL | Map rendering and interaction |
+| MapLibre GL JS 6 and WebGL 2 | Map rendering and interaction |
 | OpenStreetMap | Experimental geographic basemap |
 | Vite and Node.js | Development and production build |
 | GitHub Actions | Type checking, automated tests and build |
