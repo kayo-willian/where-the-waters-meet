@@ -64,14 +64,7 @@ A preparação dos dados e o desenvolvimento do software são tratados como ativ
 
 Consulte a [investigação das fontes](FONTES_DE_DADOS.md), a [arquitetura](ARQUITETURA.md) e os [créditos de terceiros](CREDITOS_DE_TERCEIROS.md) para conhecer a procedência, o processamento e as limitações.
 
-## Desenvolvimento em imagens
-
-| Fundação cartográfica | Investigação da resolução espacial |
-| :---: | :---: |
-| <img src="../assets/evidence/2026-11-29/02-perola-initial-portuguese-map.png" alt="Interface inicial Pérola" width="430"> | <img src="../assets/evidence/2026-11-29/38-sentinel-2026-11-08-urban-resolution-limit.png" alt="Detalhe urbano Sentinel-2 no QGIS" width="430"> |
-| Mapa inicial em português. © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright). | Teste de imagens de 10 m no QGIS. Contains modified Copernicus Sentinel data 2026 (Earth Search); © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright) quando visível. |
-
-O [arquivo de evidências de desenvolvimento](../assets/evidence/2026-11-29/README.md) preserva experimentos selecionados com as atribuições das fontes.
+Consulte o [arquivo de evidências de desenvolvimento](../assets/evidence/2026-11-29/README.md) para experimentos técnicos anteriores e atribuições das fontes.
 
 ## Para onde o projeto caminha
 

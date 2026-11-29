@@ -64,14 +64,7 @@ Data preparation and software development are treated as separate activities.
 
 See the [data investigation](docs/DATA_SOURCES.md), [architecture](docs/ARCHITECTURE.md) and [third-party notices](docs/THIRD_PARTY_NOTICES.md) for provenance, processing and limitations.
 
-## Development in images
-
-| Early cartographic foundation | Investigating spatial resolution |
-| :---: | :---: |
-| <img src="docs/assets/evidence/2026-11-29/02-perola-initial-portuguese-map.png" alt="Initial Pérola interface" width="430"> | <img src="docs/assets/evidence/2026-11-29/38-sentinel-2026-11-08-urban-resolution-limit.png" alt="Sentinel-2 urban detail in QGIS" width="430"> |
-| Initial Portuguese map. © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). | QGIS test of 10 m imagery. Contains modified Copernicus Sentinel data 2026 (Earth Search); © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) where visible. |
-
-The [development evidence archive](docs/assets/evidence/2026-11-29/README.md) preserves selected experiments with their source credits.
+See the [development evidence archive](docs/assets/evidence/2026-11-29/README.md) for earlier technical experiments and source credits.
 
 ## Where it is going
 
