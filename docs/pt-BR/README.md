@@ -2,131 +2,127 @@
 
 ![Ilustração conceitual inspirada no encontro dos rios Tapajós e Amazonas](../assets/cover2.png)
 
-<p align="center">
-  <a href="../../LICENSE"><img alt="Licença GPL-3.0-only" src="https://img.shields.io/badge/Licen%C3%A7a-GPL--3.0--only-246B58?style=flat-square"></a>
-  <a href="../../package.json"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white"></a>
-  <a href="ARQUITETURA.md"><img alt="MapLibre GL JS" src="https://img.shields.io/badge/MapLibre_GL_JS-246B58?style=flat-square"></a>
-  <a href="https://github.com/kayo-willian/where-the-waters-meet/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/kayo-willian/where-the-waters-meet/ci.yml?branch=main&amp;style=flat-square&amp;label=CI"></a>
-</p>
+**Uma exploração independente e de código aberto das águas amazônicas, a partir de Santarém, Brasil.**
 
-<p align="center"><strong>Águas amazônicas, de Santarém à bacia do Tapajós.</strong></p>
+[![Pré-lançamento](https://img.shields.io/github/v/release/kayo-willian/where-the-waters-meet?include_prereleases&style=flat-square&label=vers%C3%A3o&color=216E64)](https://github.com/kayo-willian/where-the-waters-meet/releases) [![Verificações CI](https://img.shields.io/github/actions/workflow/status/kayo-willian/where-the-waters-meet/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/kayo-willian/where-the-waters-meet/actions/workflows/ci.yml) [![GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-216E64?style=flat-square)](../../LICENSE) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](../../package.json) [![MapLibre GL JS](https://img.shields.io/badge/MapLibre_GL_JS-216E64?style=flat-square)](ARQUITETURA.md) [![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)](FONTES_DE_DADOS.md)
 
-<p align="center">
-  <a href="../../README.md">English</a> ·
-  <a href="PRIMEIROS_PASSOS.md">Primeiros passos</a> ·
-  <a href="ROTEIRO.md">Roteiro</a> ·
-  <a href="https://github.com/kayo-willian/where-the-waters-meet/issues">Issues</a>
-</p>
+[English](../../README.md) · [Versões](https://github.com/kayo-willian/where-the-waters-meet/releases) · [Fontes de dados](FONTES_DE_DADOS.md) · [Roteiro](ROTEIRO.md) · [Discussões](https://github.com/kayo-willian/where-the-waters-meet/discussions)
 
-## Visão geral
+## Por que este projeto existe
 
-Onde as Águas se Encontram é um projeto independente e de código aberto dedicado à exploração geográfica, hidrológica e ambiental das águas amazônicas. Nasceu em Santarém, Pará, Brasil, onde o Tapajós encontra o Amazonas.
+Em Santarém, no Pará, os rios Tapajós e Amazonas fazem parte da vida cotidiana. Suas águas em constante mudança, ilhas, praias e afluentes são um ponto de partida para compreender um sistema hidrográfico muito maior.
 
-A área inicial de estudo se estende em direção ao Arapiuns, Alter do Chão, Belterra, Mojuí dos Campos e às ilhas, lagos e praias próximas. Os rios são o foco; comunidades e limites territoriais oferecem contexto geográfico.
+Onde as Águas se Encontram nasceu de uma questão local: como a tecnologia pode tornar a geografia e a dinâmica ambiental das águas amazônicas mais fáceis de explorar e compreender?
 
-## Desenvolvimento atual
+O objetivo é reunir cartografia, observações por satélite e, futuramente, medições hidrológicas em um ambiente interativo e acessível de aprendizado. O projeto é desenvolvido de forma independente, com atenção ao contexto geográfico regional e à confiabilidade dos dados.
 
-> **Experimental · Pré-lançamento**  
-> A [fundação v0.0.1](https://github.com/kayo-willian/where-the-waters-meet/releases/tag/v0.0.1) está publicada. O código atual corresponde à preparação da `v0.1.0-alpha.1` (Hydrographic Exploration). Ainda não há versão estável nem aplicação hospedada anunciada.
+## Do encontro das águas à bacia hidrográfica
 
-| Disponível | Em investigação |
+| Objetivo | Direção |
 | --- | --- |
-| Mapa interativo centrado em Santarém | Verificação e redistribuição dos dados hidrográficos |
-| Deslocamento, zoom, rotação, bússola e retorno | Limites municipais oficiais |
-| Escala métrica e coordenadas do centro | Registros reais de estações hidrológicas |
-| Inglês e português brasileiro | Rede hidrográfica conectada |
-| Diagnóstico gráfico local e terreno 3D opcional | Observações ambientais |
-| Camadas locais opcionais de água e satélite | Cobertura atualizada, precisão do terreno e reformulação visual |
+| Explorar | Visualizar rios, lagos, ilhas e relevo por meio de mapas e imagens interativas. |
+| Compreender | Relacionar feições geográficas a registros de níveis, vazões e mudanças sazonais. |
+| Seguir o Rio | Percorrer o Tapajós da confluência do Juruena e do Teles Pires até a foz em Santarém, utilizando uma rede hidrográfica validada. |
+| Tornar a informação acessível | Construir uma experiência bilíngue que favoreça o aprendizado, a curiosidade local e pesquisas futuras. |
 
-O protótipo permite ocultar o mapa base do OpenStreetMap, classificar polígonos de água locais opcionais e selecionar uma cena de satélite local por vez. O laboratório de 29 de novembro utilizou 21 MultiPolygons da ANA, imagens Sentinel-2 (10 m) e CBERS-4A (2 m), com elevação opcional do Mapzen. Os dados de pesquisa não acompanham a distribuição. O [registro de investigação das fontes](FONTES_DE_DADOS.md) descreve cenas, processamento e limitações.
+A área inicial de estudo inclui Santarém, o baixo Tapajós, os rios Amazonas e Arapiuns, Alter do Chão e comunidades próximas. A cobertura mais ampla da bacia é uma meta, não uma capacidade atual.
 
-O protótipo hidrográfico foi testado no Ubuntu com Firefox, com estimativas informais de 50–64 FPS na Intel HD Graphics 4000. Essas observações não constituem benchmark. A troca de idioma ainda reinicia a câmera e a seleção de camadas.
+## O que existe hoje
 
-## Evidências de desenvolvimento
+> **[v0.1.0-alpha.1 — Hydrographic Exploration](https://github.com/kayo-willian/where-the-waters-meet/releases/tag/v0.1.0-alpha.1)**  
+> Publicada em 29 de novembro de 2026. Protótipo inicial de software; ainda não há aplicação hospedada publicamente.
 
-![Terreno 3D experimental com imagem Sentinel-2 sobre Santarém](../assets/evidence/2026-11-29/53-terrain-3d-sentinel-view.png)
+![Terreno experimental e imagem de satélite Sentinel-2 em Santarém](../assets/evidence/2026-11-29/53-terrain-3d-sentinel-view.png)
 
-*Prévia local de pesquisa, 29 de novembro de 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright); Mapzen/AWS Terrain Tiles ([fontes de elevação](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). A atribuição ANA/IBAMA aparece na interface; as camadas de água estão desativadas. Os arquivos de satélite não acompanham a distribuição.*
+*Protótipo local real, não uma ilustração conceitual. Contains modified Copernicus Sentinel data 2026 (Earth Search); © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright); Mapzen/AWS Terrain Tiles ([fontes de elevação](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). As camadas de água estão desativadas; a ANA/IBAMA é creditada na interface.*
 
-O [arquivo de evidências de desenvolvimento](../assets/evidence/2026-11-29/README.md) registra o mapa inicial, os limites das imagens de 10 m e o primeiro experimento de terreno.
+| Funcional no protótipo | Ainda por desenvolver |
+| --- | --- |
+| Mapa interativo, inclinação e rotação da câmera, terreno 3D experimental | Interface imersiva, tradução integral da cartografia e exploração em globo |
+| Polígonos de água opcionais e controles individuais de camadas | Rede hidrográfica validada e limites oficiais |
+| Imagens opcionais Sentinel-2 e CBERS-4A | Registros de estações hidrológicas e séries temporais |
 
-## Primeiros passos
+O laboratório local avaliou duas bases de massas d'água da ANA, preparou 21 MultiPolygons e gerou 946 blocos raster de imagens de satélite. A versão alpha passou por 10 testes automatizados, verificação TypeScript e compilação de produção; o desenvolvimento e a prévia de produção foram testados no Ubuntu/Firefox com Intel HD Graphics 4000.
 
-A aplicação é executada no navegador e não está vinculada ao Ubuntu nem a uma distribuição Linux específica.
+**Os conjuntos de pesquisa não acompanham a versão.** Uma clonagem limpa oferece o mapa base e o terreno opcional; as camadas de água e satélite exigem arquivos locais preparados separadamente.
 
-**Requisitos:** Git, Node.js 24 LTS, npm, navegador com suporte a WebGL 2 e conexão à internet.
+## Como está sendo construído
+
+A preparação dos dados e o desenvolvimento do software são tratados como atividades distintas.
+
+1. **Investigar:** identificar fontes, datas, cobertura, resolução e licenciamento.
+2. **Preparar:** inspecionar e corrigir geometrias no QGIS; extrair imagens de satélite e gerar blocos XYZ com GDAL.
+3. **Integrar:** renderizar camadas vetoriais e raster opcionais em uma aplicação TypeScript com MapLibre GL JS e WebGL 2.
+4. **Testar e documentar:** validar entradas, realizar testes locais e registrar falhas, limitações, fontes e histórico de versões.
+
+| Fonte investigada | Finalidade |
+| --- | --- |
+| ANA/SNIRH e IBAMA | Polígonos de superfícies da água e referências hidrográficas |
+| Copernicus Sentinel-2 | Imagens ópticas regionais, 10 m nominais |
+| INPE CBERS-4A | Imagens fusionadas de maior detalhe, espaçamento de 2 m |
+| OpenStreetMap e Mapzen/AWS | Contexto cartográfico e elevação experimental |
+
+Consulte a [investigação das fontes](FONTES_DE_DADOS.md), a [arquitetura](ARQUITETURA.md) e os [créditos de terceiros](CREDITOS_DE_TERCEIROS.md) para conhecer a procedência, o processamento e as limitações.
+
+## Desenvolvimento em imagens
+
+| Fundação cartográfica | Investigação da resolução espacial |
+| :---: | :---: |
+| <img src="../assets/evidence/2026-11-29/02-perola-initial-portuguese-map.png" alt="Interface inicial Pérola" width="430"> | <img src="../assets/evidence/2026-11-29/38-sentinel-2026-11-08-urban-resolution-limit.png" alt="Detalhe urbano Sentinel-2 no QGIS" width="430"> |
+| Mapa inicial em português. © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright). | Teste de imagens de 10 m no QGIS. Contains modified Copernicus Sentinel data 2026 (Earth Search); © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright) quando visível. |
+
+O [arquivo de evidências de desenvolvimento](../assets/evidence/2026-11-29/README.md) preserva experimentos selecionados com as atribuições das fontes.
+
+## Para onde o projeto caminha
+
+- Reformular a interface em torno da paisagem, com experiência integralmente bilíngue e hospedagem pública quando os direitos dos dados e requisitos dos serviços estiverem resolvidos.
+- Investigar registros reais de estações hidrológicas, limites municipais, qualidade da elevação e variação sazonal da superfície da água.
+- Ampliar a cobertura pela bacia do Tapajós e desenvolver **Seguir o Rio**.
+- Explorar chuva, cheias, secas, queimadas e outras observações ambientais quando houver dados e métodos adequados.
+
+São metas de pesquisa e desenvolvimento, não um cronograma de lançamentos garantidos. Consulte o [roteiro](ROTEIRO.md).
+
+## Executar o protótipo
+
+Requer Git, Node.js 24 LTS, npm, navegador com WebGL 2 e acesso à internet.
 
 ```sh
 git clone https://github.com/kayo-willian/where-the-waters-meet.git
 cd where-the-waters-meet
 npm ci
-npm run dev
+npm run dev -- --host 127.0.0.1
 ```
 
-Abra o endereço indicado pelo Vite, normalmente `http://localhost:5173`. A versão atual não exige chave de API nem conta.
+Abra o endereço exibido pelo Vite. O mapa base não exige conta nem chave de API. Consulte o [guia de primeiros passos](PRIMEIROS_PASSOS.md) para arquivos opcionais de pesquisa, prévia de produção e solução de problemas.
 
-Para instalação detalhada, comandos de desenvolvimento, testes gráficos e solução de problemas, consulte o [guia de primeiros passos](PRIMEIROS_PASSOS.md).
+## Aberto a contribuições científicas e técnicas
 
-## Direção do projeto
+Este é um projeto experimental de software e aprendizado, **não um modelo hidrológico validado cientificamente**. As cores da camada vetorial são categorias, as imagens de satélite são observações de datas específicas e a elevação do terreno não representa a profundidade dos rios. O projeto não oferece orientações oficiais de navegação, monitoramento ambiental ou segurança.
 
-A próxima etapa prioriza a validação das camadas opcionais, a confirmação dos direitos dos dados, a reformulação da interface de exploração e a investigação de observações hidrológicas reais.
+Contribuições de pesquisadores, educadores, estudantes e desenvolvedores são bem-vindas, especialmente sobre fontes regionais, precisão geográfica, metodologia hidrológica e desenvolvimento de software. Compartilhe sugestões nas [discussões](https://github.com/kayo-willian/where-the-waters-meet/discussions) ou [issues](https://github.com/kayo-willian/where-the-waters-meet/issues) e consulte o [guia de contribuição](CONTRIBUINDO.md).
 
-**Seguir o Rio** é uma funcionalidade prevista para explorar o Tapajós desde a confluência do Juruena e do Teles Pires até a foz em Santarém. Serão necessárias conexões hidrográficas validadas para traçar percursos, afluentes, direções de fluxo e distâncias.
-
-Investigações futuras poderão incluir níveis, vazões, cheias e secas, melhorias no relevo e na cobertura de satélite, chuva, queimadas, fumaça e qualidade do ar, com possibilidade de acesso sem conexão e visualização em globo.
-
-Consulte o [roteiro](ROTEIRO.md) e as [fontes de dados](FONTES_DE_DADOS.md) para conhecer o escopo, as etapas e as limitações.
-
-## Tecnologia
-
-| Componente | Função |
+| Documentação técnica | Registros do projeto |
 | --- | --- |
-| TypeScript, HTML e CSS | Interface no navegador |
-| MapLibre GL JS 6 e WebGL 2 | Renderização e interação cartográfica |
-| OpenStreetMap | Mapa base experimental |
-| Vite e Node.js | Desenvolvimento e compilação |
-| GitHub Actions | Verificação de tipos, testes e compilação |
-
-CodeQL e Dependency Review estão configurados para verificações de segurança. As atualizações de dependências são revisadas manualmente. Consulte a [arquitetura](ARQUITETURA.md) para detalhes técnicos e o [guia de contribuição](CONTRIBUINDO.md) para verificações de desenvolvimento.
-
-## Documentação
-
-| Explore | Projeto e comunidade |
-| --- | --- |
-| [Primeiros passos](PRIMEIROS_PASSOS.md) | [Contribuindo](CONTRIBUINDO.md) |
-| [Roteiro](ROTEIRO.md) | [Código de conduta](CODIGO_DE_CONDUTA.md) |
-| [Arquitetura](ARQUITETURA.md) | [Política de segurança](SEGURANCA.md) |
-| [Fontes de dados](FONTES_DE_DADOS.md) | [Privacidade](PRIVACIDADE.md) |
-| [Histórico de alterações](HISTORICO_DE_ALTERACOES.md) | [Créditos de terceiros](CREDITOS_DE_TERCEIROS.md) |
-
-## Contribuição
-
-Testes no Linux, pesquisas geográficas, documentação e contribuições de código são bem-vindos. Escolha uma tarefa nas [issues abertas](https://github.com/kayo-willian/where-the-waters-meet/issues) ou compartilhe dúvidas e ideias nas [discussões](https://github.com/kayo-willian/where-the-waters-meet/discussions). Consulte as orientações de contribuição e conduta antes de enviar alterações.
-
-Nunca versione credenciais ou chaves confidenciais de API, inclusive em configurações do lado do cliente. Comunique vulnerabilidades em particular conforme a [política de segurança](SEGURANCA.md).
-
-## Autoria e licença
-
-Criado por Kayo Willian em Santarém, Pará, Brasil. Copyright © 2026 Kayo Willian. O código autoral é distribuído sob a [GPL-3.0-only](../../LICENSE). Materiais externos conservam suas próprias condições.
-
-Para pesquisas e trabalhos acadêmicos, consulte os [metadados de citação](../../CITATION.cff). Informações adicionais estão disponíveis na [autoria](AUTORES.md), nos [avisos legais](AVISOS_LEGAIS.md) e na [proposta de termos adicionais](TERMOS_ADICIONAIS.md), que permanece pendente de aprovação.
-
-O projeto tem finalidade informativa e educacional, não constitui serviço oficial de navegação, monitoramento ambiental ou segurança. A capa é uma ilustração conceitual, não um registro de satélite. Consulte a [isenção de responsabilidade](ISENCAO_DE_RESPONSABILIDADE.md).
+| [Primeiros passos](PRIMEIROS_PASSOS.md) · [Arquitetura](ARQUITETURA.md) | [Histórico de alterações](HISTORICO_DE_ALTERACOES.md) · [Versões](https://github.com/kayo-willian/where-the-waters-meet/releases) |
+| [Fontes de dados](FONTES_DE_DADOS.md) · [Créditos de terceiros](CREDITOS_DE_TERCEIROS.md) | [Roteiro](ROTEIRO.md) · [Evidências](../assets/evidence/2026-11-29/README.md) |
+| [Segurança](SEGURANCA.md) · [Privacidade](PRIVACIDADE.md) | [Código de conduta](CODIGO_DE_CONDUTA.md) · [Citação](../../CITATION.cff) |
 
 ## Desenvolvimento assistido por IA (Vibe Coding)
 
-Onde as Águas se Encontram é desenvolvido utilizando uma abordagem assistida por inteligência artificial, popularmente conhecida como vibe coding. Uma parte substancial do código-fonte, da arquitetura, da documentação e dos testes automatizados foi gerada ou aprimorada em colaboração com ferramentas de inteligência artificial.
+Uma parte substancial do código-fonte, da arquitetura, da documentação e dos testes automatizados é gerada ou aprimorada com IA por uma abordagem conhecida como vibe coding. A concepção original, a direção criativa, o recorte geográfico, os experimentos práticos, os testes locais e as decisões finais são conduzidos por Kayo Willian.
 
-A concepção original, a direção criativa, o recorte geográfico, os experimentos práticos, os testes locais e as decisões finais são conduzidos pelo idealizador do projeto, Kayo Willian.
+| Ferramenta e modelo | Participação |
+| --- | --- |
+| ChatGPT Plus (GPT-6.2) | Planejamento, discussões arquiteturais, orientação e revisão técnica |
+| OpenAI Codex (Astra GPT-6.2) | Implementação, testes, documentação e manutenção do repositório |
+| Claude (Sonnet 5.5) | Análise técnica independente, revisão crítica e recomendações |
 
-O projeto constitui tanto uma iniciativa experimental de software quanto uma experiência de aprendizado na interseção entre tecnologia, dados geoespaciais e águas amazônicas. Ainda não passou por validação científica.
+A assistência de IA não implica vínculo institucional, patrocínio ou endosso. A validação científica permanece uma necessidade em aberto.
 
-### Ferramentas e modelos de IA
+## Autoria e licença
 
-- ChatGPT Plus (GPT-6.2): planejamento do projeto, discussões arquiteturais, orientação e revisão técnica.
-- OpenAI Codex (Astra GPT-6.2): implementação do software, testes, documentação e manutenção do repositório.
-- Claude (Sonnet 5.5): análise técnica independente, revisão crítica e recomendações.
+Criado por **Kayo Willian**, em Santarém, Pará, Brasil. Copyright © 2026 Kayo Willian. O código autoral é licenciado sob [GPL-3.0-only](../../LICENSE); dados e imagens externos conservam suas próprias condições. A capa é uma ilustração conceitual, não uma observação de satélite.
 
-Essas ferramentas auxiliam o processo de desenvolvimento e não implicam vínculo institucional, patrocínio ou endosso.
+[Autoria](AUTORES.md) · [Citação](../../CITATION.cff) · [Avisos legais](AVISOS_LEGAIS.md) · [Proposta de termos adicionais (pendente)](TERMOS_ADICIONAIS.md) · [Isenção de responsabilidade](ISENCAO_DE_RESPONSABILIDADE.md)
 
 O projeto teve como inspiração inicial [Where the Water Goes](https://github.com/thecrownjoel/where-the-water-goes), um projeto de código aberto licenciado sob a Apache 2.0.
