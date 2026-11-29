@@ -42,6 +42,14 @@ The prototype can hide the OpenStreetMap basemap, classify optional local water 
 
 The hydrography prototype was tested on Ubuntu and Firefox with informal frame estimates of 50–64 FPS on Intel HD Graphics 4000. These observations are not a benchmark. Language changes still reset the camera and layer selections.
 
+## Development evidence
+
+![Experimental 3D terrain with Sentinel-2 imagery over Santarém](docs/assets/evidence/2026-11-29/53-terrain-3d-sentinel-view.png)
+
+*Local research preview, November 29, 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © OpenStreetMap contributors; Mapzen/AWS Terrain Tiles ([elevation sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). ANA/IBAMA attribution is visible in the interface; water overlays are switched off. The satellite files are not bundled.*
+
+The [development evidence archive](docs/assets/evidence/2026-11-29/README.md) records the early map, the limits of 10 m imagery and the first terrain experiment.
+
 ## Getting started
 
 The application is browser-based and is not tied to Ubuntu or any specific Linux distribution.

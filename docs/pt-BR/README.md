@@ -42,6 +42,14 @@ O protótipo permite ocultar o mapa base do OpenStreetMap, classificar polígono
 
 O protótipo hidrográfico foi testado no Ubuntu com Firefox, com estimativas informais de 50–64 FPS na Intel HD Graphics 4000. Essas observações não constituem benchmark. A troca de idioma ainda reinicia a câmera e a seleção de camadas.
 
+## Evidências de desenvolvimento
+
+![Terreno 3D experimental com imagem Sentinel-2 sobre Santarém](../assets/evidence/2026-11-29/53-terrain-3d-sentinel-view.png)
+
+*Prévia local de pesquisa, 29 de novembro de 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © colaboradores do OpenStreetMap; Mapzen/AWS Terrain Tiles ([fontes de elevação](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). A atribuição ANA/IBAMA aparece na interface; as camadas de água estão desativadas. Os arquivos de satélite não acompanham a distribuição.*
+
+O [arquivo de evidências de desenvolvimento](../assets/evidence/2026-11-29/README.md) registra o mapa inicial, os limites das imagens de 10 m e o primeiro experimento de terreno.
+
 ## Primeiros passos
 
 A aplicação é executada no navegador e não está vinculada ao Ubuntu nem a uma distribuição Linux específica.
