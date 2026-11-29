@@ -1,3 +1,4 @@
+import { addLocalHydrography } from './hydrography'
 import { text, language, applyLanguage } from './language'
 import mapLibreLicense from "../node_modules/maplibre-gl/LICENSE.txt?url"
 import { trackDiagnostics } from "./diagnostics"
@@ -29,7 +30,7 @@ function initialize() {
   try {
     map = new Map({
       container: 'map', style: mapStyle(language), ...initialView,
-      pixelRatio: 1, maxZoom: 19, maxPitch: 0,
+      pixelRatio: 1, maxZoom: 19, maxPitch: 65,
       attributionControl: { compact: false },
       locale: {
         'Map.Title': text('mapTitle'),
@@ -43,6 +44,10 @@ function initialize() {
     document.querySelector('#webgl')!.textContent = text('noContext')
     reportError(text('failed'), text('webglError'))
     return
+  }
+
+  if (import.meta.env.DEV) {
+    map.once('load', () => addLocalHydrography(map, language))
   }
 
   map.addControl(new NavigationControl(), 'top-right')
