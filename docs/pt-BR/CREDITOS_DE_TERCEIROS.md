@@ -4,7 +4,7 @@
 
 | Componente | Responsável | Versão | Licença | Finalidade |
 | --- | --- | --- | --- | --- |
-| [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/) | Colaboradores do MapLibre | 5.24.1 | BSD-3-Clause | Renderização WebGL, interação e controles cartográficos. |
+| [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/) | Colaboradores do MapLibre | 6.20.0 | BSD-3-Clause | Renderização WebGL, interação e controles cartográficos. |
 | [Vite](https://vite.dev/guide/) | Evan You e colaboradores | 7.3.8 | MIT | Servidor local e compilação da interface. |
 | [TypeScript](https://www.typescriptlang.org/docs/) | Microsoft e colaboradores | 5.9.3 | Apache-2.0 | Verificação estática dos tipos. |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | Colaboradores do OpenStreetMap e OpenStreetMap Foundation | Serviço contínuo, sem versão fixada | Dados sob ODbL 1.0 e política do serviço de blocos | Cartografia raster consultada sob demanda. |
