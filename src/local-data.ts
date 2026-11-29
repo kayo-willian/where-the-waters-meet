@@ -16,12 +16,36 @@ export function localDataEnabled(host: string, development: boolean, search: str
     (development || new URLSearchParams(search).get('local-data') === '1')
 }
 
+function position(value: unknown): value is number[] {
+  return Array.isArray(value) && value.length >= 2 &&
+    value.every(n => typeof n === 'number' && Number.isFinite(n)) &&
+    Math.abs(value[0]) <= 180 && Math.abs(value[1]) <= 90
+}
+
+function ring(value: unknown): boolean {
+  if (!Array.isArray(value) || value.length < 4 || !value.every(position)) return false
+  const first = value[0]
+  const last = value[value.length - 1]
+  return first.length === last.length && first.every((n, i) => n === last[i])
+}
+
+function polygon(value: unknown): boolean {
+  return Array.isArray(value) && value.length > 0 && value.every(ring)
+}
+
+function waterGeometry(value: unknown): boolean {
+  if (!record(value)) return false
+  if (value.type === 'Polygon') return polygon(value.coordinates)
+  return value.type === 'MultiPolygon' && Array.isArray(value.coordinates) &&
+    value.coordinates.length > 0 && value.coordinates.every(polygon)
+}
+
+// Structural validation only; topological validity is checked in QGIS.
 export function isWaterCollection(value: unknown): value is FeatureCollection<Polygon | MultiPolygon> {
   return record(value) && value.type === 'FeatureCollection' &&
     Array.isArray(value.features) && value.features.length > 0 &&
     value.features.every(feature => record(feature) && feature.type === 'Feature' &&
-      record(feature.geometry) && ['Polygon', 'MultiPolygon'].includes(String(feature.geometry.type)) &&
-      Array.isArray(feature.geometry.coordinates) && feature.geometry.coordinates.length > 0 &&
+      waterGeometry(feature.geometry) &&
       record(feature.properties) &&
       (typeof feature.properties.nmoriginal === 'string' || feature.properties.nmoriginal === null))
 }
@@ -29,7 +53,7 @@ export function isWaterCollection(value: unknown): value is FeatureCollection<Po
 export function parseSatelliteSources(value: unknown): SatelliteSource[] {
   if (!Array.isArray(value)) throw new Error('Invalid satellite metadata')
   const seen = new Set<string>()
-  return value.map(item => {
+  return value.map((item): SatelliteSource => {
     if (!record(item) || (item.id !== 'sentinel-2026-11-08' && item.id !== 'cbers-2026-09-26')) {
       throw new Error('Unknown satellite source')
     }

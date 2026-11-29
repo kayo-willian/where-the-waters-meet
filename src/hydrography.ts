@@ -86,12 +86,12 @@ export async function addLocalHydrography(map: Map, language: string, local: boo
 
     map.addSource('water-surfaces', {
       type: 'geojson',
-      data: data,
+      data,
       attribution: pt
         ? 'ANA / IBAMA (revisão da base de 2019)'
         : 'ANA / IBAMA (2019 dataset revision)',
     })
-  
+
     map.addLayer({
       id: 'water-surfaces-fill',
       type: 'fill',
@@ -116,7 +116,7 @@ export async function addLocalHydrography(map: Map, language: string, local: boo
         updateFilter()
       })
     })
-  
+
     checkbox(
       pt ? 'Sem identificação' : 'Unidentified water bodies',
       unknownColor,
