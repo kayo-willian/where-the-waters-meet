@@ -27,7 +27,7 @@ A área inicial de estudo se estende em direção ao Arapiuns, Alter do Chão, B
 ## Desenvolvimento atual
 
 > **Experimental · Pré-lançamento**  
-> A [fundação v0.0.1](https://github.com/kayo-willian/where-the-waters-meet/releases/tag/v0.0.1) está publicada. O protótipo hidrográfico experimental está em desenvolvimento. Ainda não há versão estável nem aplicação hospedada anunciada.
+> A [fundação v0.0.1](https://github.com/kayo-willian/where-the-waters-meet/releases/tag/v0.0.1) está publicada. O código atual corresponde à preparação da `v0.1.0-alpha.1` (Hydrographic Exploration). Ainda não há versão estável nem aplicação hospedada anunciada.
 
 | Disponível | Em investigação |
 | --- | --- |
@@ -46,7 +46,7 @@ O protótipo hidrográfico foi testado no Ubuntu com Firefox, com estimativas in
 
 ![Terreno 3D experimental com imagem Sentinel-2 sobre Santarém](../assets/evidence/2026-11-29/53-terrain-3d-sentinel-view.png)
 
-*Prévia local de pesquisa, 29 de novembro de 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © colaboradores do OpenStreetMap; Mapzen/AWS Terrain Tiles ([fontes de elevação](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). A atribuição ANA/IBAMA aparece na interface; as camadas de água estão desativadas. Os arquivos de satélite não acompanham a distribuição.*
+*Prévia local de pesquisa, 29 de novembro de 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright); Mapzen/AWS Terrain Tiles ([fontes de elevação](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). A atribuição ANA/IBAMA aparece na interface; as camadas de água estão desativadas. Os arquivos de satélite não acompanham a distribuição.*
 
 O [arquivo de evidências de desenvolvimento](../assets/evidence/2026-11-29/README.md) registra o mapa inicial, os limites das imagens de 10 m e o primeiro experimento de terreno.
 

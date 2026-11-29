@@ -27,7 +27,7 @@ The first study area extends toward the Arapiuns, Alter do Chão, Belterra, Moju
 ## Current development
 
 > **Experimental · Pre-release**  
-> The [v0.0.1 foundation](https://github.com/kayo-willian/where-the-waters-meet/releases/tag/v0.0.1) is published. The experimental hydrographic prototype is under development. No stable release or hosted application has been announced.
+> The [v0.0.1 foundation](https://github.com/kayo-willian/where-the-waters-meet/releases/tag/v0.0.1) is published. The current code targets `v0.1.0-alpha.1` (Hydrographic Exploration). No stable release or hosted application has been announced.
 
 | Available now | Under investigation |
 | --- | --- |
@@ -46,7 +46,7 @@ The hydrography prototype was tested on Ubuntu and Firefox with informal frame e
 
 ![Experimental 3D terrain with Sentinel-2 imagery over Santarém](docs/assets/evidence/2026-11-29/53-terrain-3d-sentinel-view.png)
 
-*Local research preview, November 29, 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © OpenStreetMap contributors; Mapzen/AWS Terrain Tiles ([elevation sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). ANA/IBAMA attribution is visible in the interface; water overlays are switched off. The satellite files are not bundled.*
+*Local research preview, November 29, 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright); Mapzen/AWS Terrain Tiles ([elevation sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)). ANA/IBAMA attribution is visible in the interface; water overlays are switched off. The satellite files are not bundled.*
 
 The [development evidence archive](docs/assets/evidence/2026-11-29/README.md) records the early map, the limits of 10 m imagery and the first terrain experiment.
 

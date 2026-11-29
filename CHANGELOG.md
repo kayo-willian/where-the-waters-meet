@@ -4,14 +4,18 @@
 
 ## Unreleased
 
+## 0.1.0-alpha.1 - 2026-11-29
+
 - Added optional local hydrographic GeoJSON, categorized water body controls and basemap visibility.
 - Added optional Sentinel-2 and CBERS-4A XYZ imagery with explicit scene selection and validated metadata.
 - Added experimental on-demand elevation terrain and camera tilt.
 - Restricted research data loading to loopback; clean clones do not require third-party research files. Production previews require explicit opt-in and manually supplied local files.
 - Added synthetic tests for local access rules, GeoJSON structure and satellite metadata.
 - Recorded the November 29 QGIS, GDAL and Firefox experiments, dataset provenance and redistribution limitations.
-- Updated bilingual documentation. Visual redesign, release validation and publication of research evidence remain pending.
+- Updated bilingual documentation and added three attributed development screenshots.
+- Local validation on Ubuntu: 10 tests passed, TypeScript and production build succeeded, npm audit reported zero vulnerabilities. The owner confirmed operation in development and production preview.
 
+The alpha distributes code and selected screenshots, not the underlying research datasets. The interface is experimental; visual redesign, broader Linux testing, dataset rights and hydrological station research remain pending.
 
 ## 0.0.1 - 2026-11-29
 
