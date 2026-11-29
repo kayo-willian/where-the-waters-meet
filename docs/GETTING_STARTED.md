@@ -4,7 +4,7 @@
 
 ## Requirements
 
-The application runs in a browser. The Linux distribution is not a dependency of the project. Ubuntu, Debian, Fedora, Arch Linux and other distributions can be used for testing provided the required software and graphics support are available. Only the initial map loading on Ubuntu with Firefox has been confirmed on physical hardware; other environments have not been certified.
+The application runs in a browser. The Linux distribution is not a dependency of the project. Ubuntu, Debian, Fedora, Arch Linux and other distributions can be used for testing provided the required software and graphics support are available. Physical testing has been performed on Ubuntu with Firefox; other environments have not been certified.
 
 - Git, Node.js 24 LTS and npm.
 - A current browser with WebGL 2 support (required by MapLibre GL JS 6).
@@ -34,9 +34,37 @@ Open the address printed by Vite, usually http://localhost:5173. No account, API
 | `npm run build` | Generate the production build in dist/ |
 | `npm run preview` | Preview the production build locally |
 
+## Optional research layers
+
+A clean clone can run without research files. The layer panel exposes the basemap and experimental 3D terrain; enabling terrain requires internet access. Local hydrography and satellite scenes require separately prepared assets. See [data sources](DATA_SOURCES.md) for provenance and distribution restrictions.
+
+For development, keep the following paths outside Git:
+
+```text
+data/local/
+  santarem-water-surfaces.geojson
+  tiles/
+    sources.json
+    sentinel-2026-11-08/{z}/{x}/{y}.png
+    cbers-2026-09-26/{z}/{x}/{y}.png
+```
+
+Use `npm run dev -- --host 127.0.0.1`. The optional tile manifest is a JSON array with entries containing `id`, `minzoom`, `maxzoom` and `bounds` (west, south, east, north in degrees). Supported IDs and zooms are `sentinel-2026-11-08` (10–14) and `cbers-2026-09-26` (12–16).
+
+To test the production bundle with assets you already have permission to use locally, run:
+
+```sh
+npm run build
+mkdir -p dist/data/local
+cp -a data/local/. dist/data/local/
+npm run preview -- --host 127.0.0.1
+```
+
+Open the address printed by Vite with `?local-data=1` appended. Without the query option the production preview uses the basemap and optional terrain only. Never upload a populated research preview directory. Rebuilding clears the previous dist directory.
+
 ## Graphics testing in Firefox
 
-The owner confirmed that the map loaded in Firefox on Ubuntu. Performance and hardware acceleration have yet to be verified.
+The owner tested the local hydrography prototype in Firefox on Ubuntu with an Intel HD Graphics 4000. The displayed frame estimates during map movement ranged from 50 to 64 FPS at a reported 1366 × 377 rendering area, with 21 MultiPolygon features. These are informal observations, not a controlled benchmark or a terrain performance measurement.
 
 1. Open Graphics in `about:support`. Record the Firefox version, window protocol, compositor and WebGL renderers. Check whether Wayland is active.
 2. Locate Santarém, the Tapajós and the Amazonas. Open **Graphics diagnostics** to check the context, renderer and resolution. The browser may hide the GPU model.

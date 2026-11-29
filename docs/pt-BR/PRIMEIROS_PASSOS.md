@@ -4,7 +4,7 @@
 
 ## Requisitos
 
-A aplicação é executada no navegador. A distribuição Linux não é uma dependência do projeto. Ubuntu, Debian, Fedora, Arch Linux e outras distribuições podem ser usadas para testes quando os programas necessários e o suporte gráfico estiverem disponíveis. Apenas o carregamento inicial no Ubuntu com Firefox foi confirmado em hardware físico; os demais ambientes ainda não foram certificados.
+A aplicação é executada no navegador. A distribuição Linux não é uma dependência do projeto. Ubuntu, Debian, Fedora, Arch Linux e outras distribuições podem ser usadas para testes quando os programas necessários e o suporte gráfico estiverem disponíveis. Os testes em hardware físico foram realizados no Ubuntu com Firefox; os demais ambientes ainda não foram certificados.
 
 - Git, Node.js 24 LTS e npm.
 - Navegador atualizado com suporte a WebGL 2 (exigido pelo MapLibre GL JS 6).
@@ -34,9 +34,37 @@ Abra o endereço indicado pelo Vite, normalmente http://localhost:5173. O mapa a
 | `npm run build` | Gerar a compilação de produção em dist/ |
 | `npm run preview` | Visualizar a compilação localmente |
 
+## Camadas opcionais de pesquisa
+
+Uma clonagem limpa funciona sem arquivos de pesquisa. O painel oferece o mapa base e o terreno 3D experimental; ativar o terreno requer internet. A hidrografia local e as cenas de satélite exigem dados preparados separadamente. Consulte as [fontes de dados](FONTES_DE_DADOS.md) para procedência e restrições de distribuição.
+
+No desenvolvimento, mantenha os caminhos a seguir fora do Git:
+
+```text
+data/local/
+  santarem-water-surfaces.geojson
+  tiles/
+    sources.json
+    sentinel-2026-11-08/{z}/{x}/{y}.png
+    cbers-2026-09-26/{z}/{x}/{y}.png
+```
+
+Use `npm run dev -- --host 127.0.0.1`. O manifesto opcional é um array JSON com entradas contendo `id`, `minzoom`, `maxzoom` e `bounds` (oeste, sul, leste, norte em graus). Os identificadores e zooms aceitos são `sentinel-2026-11-08` (10–14) e `cbers-2026-09-26` (12–16).
+
+Para testar a compilação de produção com dados que você já tenha autorização para utilizar localmente:
+
+```sh
+npm run build
+mkdir -p dist/data/local
+cp -a data/local/. dist/data/local/
+npm run preview -- --host 127.0.0.1
+```
+
+Abra o endereço informado pelo Vite acrescentando `?local-data=1`. Sem essa opção, a prévia usa apenas o mapa base e o terreno opcional. Nunca publique um diretório de prévia preenchido com dados de pesquisa. Uma nova compilação limpa o diretório dist anterior.
+
 ## Teste gráfico no Firefox
 
-O proprietário confirmou que o mapa carregou no Firefox no Ubuntu. O desempenho e o uso de aceleração gráfica ainda não foram verificados.
+O proprietário testou o protótipo hidrográfico local no Firefox com Ubuntu e Intel HD Graphics 4000. As estimativas exibidas durante a movimentação variaram de 50 a 64 FPS, com área de renderização informada de 1366 × 377 e 21 MultiPolygons. São observações informais, não um benchmark controlado nem uma medição de desempenho do terreno.
 
 1. Consulte a seção **Gráficos** de `about:support` e anote a versão do Firefox, o protocolo de janela, a composição e os renderizadores WebGL informados. No Ubuntu de destino, confira se a sessão usa Wayland.
 2. Abra o projeto Onde as Águas se Encontram e confirme que Santarém, o Tapajós e o Amazonas aparecem. Abra **Diagnóstico gráfico**. Registre o contexto usado, o renderizador disponível e a resolução. O navegador pode ocultar o modelo da GPU.
