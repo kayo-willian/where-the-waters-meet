@@ -22,7 +22,6 @@ for (const [language, credit] of [
     const style = mapStyle(language)
     const source = style.sources[style.layers[0].source]
     assert.deepEqual(source.tiles, ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'])
-    assert.ok(source.attribution.includes('https://www.openstreetmap.org/copyright'))
-    assert.ok(source.attribution.includes(credit))
+    assert.equal(source.attribution, `© <a href="https://www.openstreetmap.org/copyright">${credit}</a>`)
   })
 }
