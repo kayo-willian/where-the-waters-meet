@@ -110,7 +110,7 @@ Open the address printed by Vite. No account or API key is required for the base
 
 ## Open to scientific and technical feedback
 
-This is an experimental software and learning project, **not a scientifically validated hydrological model**. Water colors in the vector layer are categories, satellite images are dated observations, and terrain elevation does not represent river depth. The project does not provide official navigation, environmental monitoring or safety guidance.
+This is an experimental software and learning project, **not a scientifically validated hydrological model**. Water colors in the vector layer are categories; satellite images are dated observations; terrain elevation does not represent river depth. The project does not provide official navigation, environmental monitoring or safety guidance.
 
 Feedback from researchers, educators, students and developers is welcome, particularly on regional datasets, geographic accuracy, hydrological methodology and software design. Use [Discussions](https://github.com/kayo-willian/where-the-waters-meet/discussions) or [Issues](https://github.com/kayo-willian/where-the-waters-meet/issues) to share suggestions, and consult the [contribution guidelines](CONTRIBUTING.md).
 
