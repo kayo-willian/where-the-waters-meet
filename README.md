@@ -6,7 +6,7 @@
 
 [![Pre-release](https://img.shields.io/badge/release-v0.1.0--alpha.1-216E64?style=flat-square)](https://github.com/kayo-willian/where-the-waters-meet/releases) [![CI checks](https://img.shields.io/badge/CI-GitHub_Actions-555555?style=flat-square)](https://github.com/kayo-willian/where-the-waters-meet/actions/workflows/ci.yml) [![GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-216E64?style=flat-square)](LICENSE) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](package.json) [![MapLibre GL JS](https://img.shields.io/badge/MapLibre_GL_JS-216E64?style=flat-square)](docs/ARCHITECTURE.md) [![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)](docs/DATA_SOURCES.md)
 
-[Português (Brasil)](docs/pt-BR/README.md) · [Releases](https://github.com/kayo-willian/where-the-waters-meet/releases) · [Data sources](docs/DATA_SOURCES.md) · [Roadmap](docs/ROADMAP.md) · [Discussions](https://github.com/kayo-willian/where-the-waters-meet/discussions)
+[Português (Brasil)](docs/pt-BR/README.md) · [Releases](https://github.com/kayo-willian/where-the-waters-meet/releases) · [Data sources](docs/DATA_SOURCES.md) · [Run the prototype](#run-the-prototype) · [Roadmap](docs/ROADMAP.md) · [Discussions](https://github.com/kayo-willian/where-the-waters-meet/discussions)
 
 ## Why this project exists
 
